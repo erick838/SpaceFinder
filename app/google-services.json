@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "610593325447",
+    "project_id": "spacefinder-9af1b",
+    "storage_bucket": "spacefinder-9af1b.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:610593325447:android:be62a795663a9b08c0d322",
+        "android_client_info": {
+          "package_name": "com.example.spacefinder"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCyd--nDNMQ2XHxk8GD4z1gZys17auOqkk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
